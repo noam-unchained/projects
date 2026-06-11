@@ -1,10 +1,10 @@
-# 🕷️ Web Scraper & File Downloader
+#  Web Scraper & File Downloader
 
 A Python tool that scrapes a target webpage and automatically extracts all links, downloads images, and saves PDF files — with a clean summary saved to disk.
 
 ---
 
-## 🚀 What It Does
+##  What It Does
 
 ### Step 1 — Link Extraction
 Parses the page HTML using **BeautifulSoup** and extracts every `<a href="...">` tag.  
@@ -24,7 +24,7 @@ Saves all extracted links to a `links.txt` file in the same download folder for 
 
 ---
 
-## 🛠️ Installation
+##  Installation
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/web-scraper-downloader.git
@@ -34,7 +34,7 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Usage
+##  Usage
 
 ```bash
 python scraper.py
@@ -65,8 +65,8 @@ Enter a name for the download folder:
 
 ---
 
-## 🧰 Tech Stack
 
+## Tech Stack
 | Library | Purpose |
 |---|---|
 | `requests` | HTTP GET requests + raw byte content for file downloads |
@@ -74,8 +74,8 @@ Enter a name for the download folder:
 | `os` | File system operations — folder creation, path handling |
 
 ---
+##  Key Concepts
 
-## 📚 Key Concepts
 
 **Why `.content` instead of `.text` for downloads?**  
 `.text` returns a decoded string — fine for HTML but it corrupts binary files like images and PDFs.  
@@ -87,15 +87,15 @@ Enter a name for the download folder:
 <a href="https://example.com/page">Click here</a>
 
 <!-- Images -->
-<img src="https://example.com/photo.jpg">
 
+<img src="https://example.com/photo.jpg">
 <!-- PDFs -->
 <a href="https://example.com/document.pdf">Download</a>
 ```
 
 ---
 
-## 🔮 Possible Extensions
+##  Possible Extensions
 
 - [ ] Recursive scraping (follow internal links)
 - [ ] Support for video files (`<video src="...">`)
@@ -105,13 +105,13 @@ Enter a name for the download folder:
 
 ---
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 This tool is for educational use. Always ensure you have permission before scraping a website.  
 Respect the site's `robots.txt` and terms of service.
 
 ---
 
-## 📄 License
+##  License
 
 MIT
