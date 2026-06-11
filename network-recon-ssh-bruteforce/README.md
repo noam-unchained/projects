@@ -1,13 +1,13 @@
-# 🔍 Network Recon & SSH Brute-Force Tool
+#  Network Recon & SSH Brute-Force Tool
 
 A Python-based penetration testing utility for lab and CTF environments.  
 Combines host discovery, port scanning, and SSH credential brute-forcing into a single interactive workflow.
 
-> ⚠️ **For educational and authorized use only.** Only run against systems you own or have explicit permission to test.
+>  **For educational and authorized use only.** Only run against systems you own or have explicit permission to test.
 
 ---
 
-## 🚀 What It Does
+##  What It Does
 
 ### Step 1 — Host Discovery
 Sends an ICMP ping packet using **Scapy** and checks whether the target responds.  
@@ -32,7 +32,7 @@ Send commands and receive output in real time. Type `finish` to disconnect.
 
 ---
 
-## 🛠️ Installation
+##  Installation
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/network-recon-ssh-bruteforce.git
@@ -42,7 +42,7 @@ pip install -r requirements.txt
 
 ---
 
-## ▶️ Usage
+##  Usage
 
 > Root privileges are required for raw packet crafting.
 
@@ -77,7 +77,7 @@ Closing connection...
 
 ---
 
-## 🧰 Tech Stack
+##  Tech Stack
 
 | Library | Purpose |
 |---|---|
@@ -88,7 +88,7 @@ Closing connection...
 
 ---
 
-## 📚 Key Concepts
+##  Key Concepts
 
 **Why `sr()` over `sr1()` for ping?**  
 `sr1()` returns the first response it receives, which can be misleading — it returns a value even on timeout, making host detection unreliable. `sr()` gives back both answered and unanswered lists, letting us accurately determine whether the target responded.
@@ -101,13 +101,13 @@ In lab/CTF environments, the SSH host key is often unknown. `AutoAddPolicy` auto
 
 ---
 
-## ⚠️ Disclaimer
+##  Disclaimer
 
 This tool is intended for **educational purposes** in controlled lab environments (e.g., VMware, TryHackMe, HackTheBox).  
 Unauthorized use against systems you do not own is illegal.
 
 ---
 
-## 📄 License
+##  License
 
 MIT
